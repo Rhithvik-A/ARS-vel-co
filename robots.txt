@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rhithvik-a.github.io/ARS-vel-co/sitemap.xml
