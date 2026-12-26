@@ -1,6 +1,6 @@
 # ARS Vel and Co, Kumbakonam
 
-**Website: https://rhithvik-a.github.io/ARS-vel-co/**
+**Website: https://ars-vel-and-co.pages.dev/**
 
 Family-owned wholesale and retail textile store in Kumbakonam, Tamil Nadu, since 1968. Founded by A. R. Sornavel. Retail and wholesale prices are the same.
 
